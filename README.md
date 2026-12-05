@@ -123,7 +123,7 @@ Integration of agents with APIs, nodes, and conditional process flows.
 ---
 
 ## 4. Ethical Hacking and Bug Hunting
-Penetration testing, vulnerability analysis, and offensive routines.
+Penetration testing, vulnerability analysis, and offensive or defensive assessment workflows.
 
 | Repository | Description | Stack | Engine | Deployment | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -133,6 +133,7 @@ Penetration testing, vulnerability analysis, and offensive routines.
 | **Darkmoon** | Autonomous offensive engine with per-technology sub-agents (web, cloud, AD, K8s); validates findings via real exploit execution; Privacy Gateway masks sensitive data from the model. | Python | Hybrid | CLI | [Link](https://github.com/ASCIT31/Dark-Moon) |
 | **Pentagi** | Kill Chain execution delegated to Docker. Lacks obfuscation or native L7 firewall bypass. | Docker/Go | Hybrid | Web UI | [Link](https://github.com/vxcontrol/pentagi) |
 | **CAI** | TCP/UDP services inference. Passive protocols without offensive exploitation payload generation. | Python | Hybrid | Library | [Link](https://github.com/aliasrobotics/CAI) |
+| **HACK THE MIRROR** | Operator-controlled defensive MCP for source-cited vulnerability assessment across OT/ICS, enterprise IT and IoT. Platform intelligence spans Windows, Linux, macOS, Android and iOS; live NVD lookups cover 418,000+ published CVE records, enriched with CISA KEV and FIRST EPSS (Alpha). | Python / Node.js | Hybrid | CLI / MCP | [Link](https://github.com/frangelbarrera/HACK-THE-MIRROR) |
 | **Awesome AI Cybersecurity** | Structured references for Red Team modeling. Purely documentary passive environment. | Markdown | N/A | Document | [Link](https://github.com/ElNiak/awesome-ai-cybersecurity) |
 
 ---
