@@ -12,7 +12,7 @@ Thanks for your interest in improving this list!
 
 | Repository | Description | Stack | Engine | Deployment | Link |
 |---|---|---|---|---|---|
-| **ToolName** | Brief, technical description | Language/Framework | Local Inference / API-based / Hybrid / N/A | CLI / Web UI / Docker / Library / IDE Extension / Document | [Link](https://url) |
+| **ToolName** | Brief, technical description | Language/Framework | Local Inference / API-based / Hybrid / N/A | CLI / Web UI / Docker / Library / IDE Extension / Document | [Link](https://example.com) |
 
 4. Engine classification:
    - **Local Inference** — Runs models locally (Ollama, llama.cpp, etc.)

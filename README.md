@@ -67,14 +67,14 @@ Base infrastructure to build autonomous agents.
 | **LangGraph** | Stateful multi-actor orchestrator mapping iterative nodes via Directed Cyclic Graphs (DCGs) with check-pointing. | Python/TS | Hybrid | Library | [Link](https://github.com/langchain-ai/langgraph) |
 | **LightAgent** | Lightweight Python agent framework with tool calling, memory, MCP/SSE integration, deterministic workflows, and LightSwarm collaboration. | Python | Hybrid | Library | [Link](https://github.com/wanxingai/LightAgent) |
 | **CrewAI** | Role-delegated DAG executor orchestrating task arrays through inter-agent message passing and memory state sharing. | Python | Hybrid | Library | [Link](https://github.com/crewAIInc/crewAI) |
-| **AutoGen** | Multi-agent converse framework utilizing socket-based RPC loops for distributed execution safely sandboxed in Docker. | Python | Hybrid | Web UI | [Link](https://github.com/microsoft/autogen) |
+| **Microsoft Agent Framework** | Open-source framework for building and orchestrating AI agents and workflows in Python and .NET; direct successor to AutoGen and Semantic Kernel. | Python/.NET | Hybrid | Library | [Link](https://github.com/microsoft/agent-framework) |
 | **MetaGPT** | Waterfall SOP emulator mapping standard operational procedures to agent hierarchies for complex codebase iteration. | Python | Hybrid | CLI | [Link](https://github.com/geekan/MetaGPT) |
 | **AutoGPT** | Recursive heuristic loop agent generating execution plans with local filesystem caching and vector embeddings. | Python/Docker | Hybrid | Web UI | [Link](https://github.com/Significant-Gravitas/AutoGPT) |
 | **Dify** | Backend-as-a-Service architecture unifying API gateways for LLM requests with embedded vector DB routing. | Docker/Python | Hybrid | Web UI | [Link](https://github.com/langgenius/dify) |
 | **Bifrost** | Open-source Go gateway exposing an OpenAI-compatible API for multi-provider routing, fallbacks, MCP, and request observability. | Go | Hybrid | Docker | [Link](https://github.com/maximhq/bifrost) |
 | **Camel-AI** | Sociodynamic role-playing simulator executing prompt-based adversarial networks through isolated inference channels. | Python | Hybrid | Library | [Link](https://github.com/camel-ai/camel) |
 | **SmolAgents** | Minimal dependency wrapper supporting local safetensors parsing and direct execution of inline python tools. | Python | Hybrid | Library | [Link](https://github.com/huggingface/smolagents) |
-| **SuperAGI** | Dockerized scalable infrastructure supporting distributed concurrent agent workers and shared vector store backends. | Docker/Python | Hybrid | Web UI | [Link](https://github.com/TransformerOptimus/SuperAGI) |
+| **SuperAGI (historical; inactive since Jan 2025)** | Open-source Docker-based platform for building and running autonomous agents with tool integrations and monitoring; last repository push was January 22, 2025. | Docker/Python | Hybrid | Web UI | [Link](https://github.com/TransformerOptimus/SuperAGI) |
 | **SandBase Harness** | Self-hosted runtime for AI coding agents with isolated workspaces, policy-gated tool execution, MCP support, and auditable task receipts. | TypeScript/Docker | Hybrid | Docker | [Link](https://github.com/sandbaseai/sandbase-harness) |
 
 ---
@@ -86,15 +86,14 @@ Development, review, and scaling of source code managed by AI.
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Aider** | Command-line AST manipulator supporting real-time git-diff integration and context-aware repository embeddings. | Python | Hybrid | CLI | [Link](https://github.com/Aider-AI/aider) |
 | **OpenHands** | Container-isolated execution environment with bidirectional headless browser manipulation and pseudo-TTY interfaces. | Docker/Python | Hybrid | Web UI | [Link](https://github.com/All-Hands-AI/OpenHands) |
-| **Void** | Electron-based IDE fork with embedded inference routing, preventing telemetry leakage via local LLM socket binding. | TypeScript | Local Inference | IDE Extension | [Link](https://github.com/voideditor/void) |
+| **Void (deprecated)** | Archived VS Code fork; the maintainers state that it is deprecated and no longer accepting contributions. Retained as a historical reference for AI-native editor integrations. | TypeScript | Local Inference | IDE Extension | [Link](https://github.com/voideditor/void) |
 | **Continue** | IDE proxy layer routing context payloads and FIM requests to strictly configured local/remote inference endpoints. | TypeScript | Hybrid | IDE Extension | [Link](https://github.com/continuedev/continue) |
 | **SWE-agent** | Automated patching daemon mapping GitHub issues to local repository diffs utilizing isolated bash evaluation. | Python | Hybrid | CLI | [Link](https://github.com/princeton-nlp/SWE-agent) |
 | **GPT-Engineer** | Scaffolding compiler converting high-level markdown specs to fully initialized workspaces via sequential AST generation. | Python | API-based | CLI | [Link](https://github.com/gpt-engineer-org/gpt-engineer) |
 | **Agentlas OS** | Local-first agent OS for portable agent teams, cross-host orchestration, MCP/A2A, and verification gates. | Python | Hybrid | CLI | [Link](https://github.com/agentlas-ai/Agentlas-OS) |
 | **Cline** | IDE-embedded background worker interacting with the Language Server Protocol and filesystem watchdogs for code mutating. | TypeScript | Hybrid | IDE Extension | [Link](https://github.com/cline/cline) |
-| **Mentat** | CLI abstraction operating over raw file streams and repository graphs for cross-file variable reference propagation. | Python | Hybrid | CLI | [Link](https://github.com/Mentat-AI/mentat) |
 | **molt** | Coding agent that won't say done on a false claim; verification on disk with receipts for accepts and refusals. Terminal and desktop. | TypeScript | Hybrid | CLI | [Link](https://github.com/solvyxtech/molt) |
-| **Plandex** | Go-based background orchestrator executing iterative refactoring tasks through detached daemon processes and git tracking. | Go | Hybrid | CLI | [Link](https://github.com/plandex-ai/plandex) |
+| **Plandex (inactive since Oct 2025)** | Open-source Go coding agent for large projects and real-world tasks; the repository's last push was October 3, 2025. | Go | Hybrid | CLI | [Link](https://github.com/plandex-ai/plandex) |
 | **Tabby** | Rust-optimized inference engine providing low-latency FIM (Fill-In-the-Middle) payload processing for code completion. | Rust/Docker | Local Inference | Docker | [Link](https://github.com/TabbyML/tabby) |
 | **fractal** | Hierarchical coding-agent runtime executing recursive loops in per-node Git worktrees with persistent SQLite state and configurable iteration, depth, child, cost, and time limits. | Python | API-based | CLI | [Link](https://github.com/plasma-ai/fractal) |
 | **Atomic Agent** | Coding and agentic runtime running open-weight models entirely on the local machine through a llama.cpp fork, with no account or API key required. Ships 56 built-in tools (browser, filesystem, git, memory, vision), MCP support, and a five-layer local memory system. Currently a developer preview: APIs, commands, and config are still moving. | TypeScript | Local Inference | CLI | [Link](https://github.com/AtomicBot-ai/atomic-agent) |
@@ -190,11 +189,10 @@ Interoperability protocols, tool-use specifications, and agent communication sta
 
 | Repository | Description | Stack | Engine | Deployment | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **MCP (Model Context Protocol)** | Open standard by Anthropic for connecting AI models to external tools, data sources, and services via a JSON-RPC protocol. | TypeScript/Python | Hybrid | Library | [Link](https://github.com/modelcontextprotocol) |
-| **A2A (Agent-to-Agent)** | Google's open protocol enabling inter-agent communication and task delegation across heterogeneous agent frameworks. | Python | Hybrid | Library | [Link](https://github.com/google/A2A) |
-| **Agent Protocol** | Unified API standard by AI Engineer Foundation defining a consistent REST interface for agent creation, execution, and task management. | Python/TS | N/A | Library | [Link](https://github.com/AI-Engineer-Foundation/AgentProtocol) |
-| **OpenAI Realtime API** | WebSocket-based specification for low-latency streaming audio and multimodal agent interactions. | Python/TS | API-based | API | [Link](https://platform.openai.com/docs/api-reference/realtime) |
-| **LangChain Tool Standard** | Standardized tool interface allowing cross-framework tool sharing between LangChain, CrewAI, AutoGen, and other agent runtimes. | Python/TS | Hybrid | Library | [Link](https://python.langchain.com/docs/concepts/tools/) |
+| **MCP (Model Context Protocol)** | Open protocol for connecting AI applications to external tools and data through JSON-RPC; donated to the Agentic AI Foundation under the Linux Foundation. | TypeScript/Python | Hybrid | Library | [Link](https://github.com/modelcontextprotocol/modelcontextprotocol) |
+| **A2A (Agent-to-Agent)** | Open standard for communication between independent agents, including capability discovery, task delegation, streaming, and asynchronous updates; originally contributed by Google to the Linux Foundation and now part of the Agentic AI Foundation. | Python | Hybrid | Library | [Link](https://github.com/a2aproject/A2A) |
+| **OpenAI Realtime API** | Low-latency speech-to-speech API for real-time agents and tool use; browser clients can connect over WebRTC, server-side clients over WebSocket, and telephony integrations over SIP. | Python/TS | API-based | API | [Link](https://developers.openai.com/api/docs/guides/realtime) |
+
 
 ---
 
@@ -238,6 +236,7 @@ Context architecture, design manuals, and additional directories.
 | **Awesome LLM Skills** | Reusable functions and dependencies for pipelines. | Markdown | N/A | Document | [Link](https://github.com/Prat011/awesome-llm-skills) |
 | **Useful AI Prompts** | Technical prompts aimed at programmers and deployment. | Markdown | N/A | Document | [Link](https://github.com/aj-geddes/useful-ai-prompts) |
 | **AI Agent Best Practices** | Architecture and risk control of scalable systems. | Markdown | N/A | Document | [Link](https://github.com/github/awesome-copilot/blob/main/instructions/ai-prompt-engineering-safety-best-practices.instructions.md) |
+| **Hugging Face Agents documentation** | Official guide to connecting agents to the Hugging Face Hub using MCP, agent skills, and the huggingface_hub SDK. | Python / Web | N/A | Document | [Link](https://huggingface.co/docs/hub/en/agents) |
 | **Awesome AI Agents** | Massive E2B directory with 100+ extra repositories. | Markdown | N/A | Document | [Link](https://github.com/e2b-dev/awesome-ai-agents) |
 | **Awesome Agents (Kyrolabs)** | Extensive compilation of autonomy tools. | Markdown | N/A | Document | [Link](https://github.com/kyrolabs/awesome-agents) |
 | **Awesome AI Agents 2026** | List of emerging repositories and trends. | Markdown | N/A | Document | [Link](https://github.com/caramaschiHG/awesome-ai-agents-2026) |
@@ -251,10 +250,9 @@ Agents integrated into enterprise pipelines, DevSecOps workflows, and corporate 
 | Project | Description | Stack | Engine | Deployment | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **GitLab Duo Agent Platform** | Agentic ecosystem integration in native CI/CD cycles. | Integration | API-based | Web UI | [Link](https://about.gitlab.com/gitlab-duo-agent-platform/) |
-| **COSMOS CI Agent** | Intelligent dependency and trace analyzer in GitLab repositories. | Python | API-based | Docker | [Link](https://gitlab.com/explore/ai-catalog) |
 | **Virtual Company Kernel** | Corporate structural role simulation with pure AI. | Python | Hybrid | CLI | [Link](https://gitlab.com/borrowbrain/virtual-company-kernel) |
 | **Ray Agentic Core** | Base layer for distributed routing, state management, and inference execution across multi-agent node clusters. | C++/Python | Hybrid | Docker | [Link](https://github.com/ray-project/ray) |
-| **Bloop AI** | Real-time active cloud container debugger and codebase navigational agent for distributed platforms. | TS/Rust | API-based | Web UI | [Link](https://github.com/BloopAI/bloop) |
+
 
 ---
 
@@ -265,7 +263,6 @@ Portals to compare frameworks and hosted agents.
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **AI Agents Directory** | Categorized index of +1,300 utilities. | Web | N/A | Web UI | [Link](https://aiagentsdirectory.com/) |
 | **AI Agents List** | Feature and pricing evaluation of +600 software solutions. | Web | N/A | Web UI | [Link](https://aiagentslist.com/) |
-| **Hugging Face Agents** | Native integration and validated list of autonomous models. | Web | N/A | Web UI | [Link](https://huggingface.co/blog/tegridydev/open-source-ai-agents-directory) |
 | **Glama MCP Directory** | Curated directory of MCP servers and AI agent tools with real-time availability checks. | Web | N/A | Web UI | [Link](https://glama.ai/mcp/servers) |
 | **Smithery** | Agent tool registry and marketplace enabling one-click installation of MCP-compatible agent extensions. | Web | N/A | Web UI | [Link](https://smithery.ai/) |
 
@@ -311,9 +308,9 @@ Semantic hypervectorial storage persisting across context limitations.
 | Repository | Description | Stack | Engine | Deployment | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Mem0** | Automatic interaction extraction into universal LTM layers. | Python | Hybrid | Web UI | [Link](https://github.com/mem0ai/mem0) |
-| **MemGPT** | RAM block management in LLMs acting as structured OS memory. | Python | Hybrid | Web UI | [Link](https://github.com/deductive-ai/MemGPT) |
-| **Zep** | Asynchronous collector and heuristic router for short-term memory. | Go/Docker | Hybrid | Docker | [Link](https://github.com/getzep/zep) |
-| **Graphiti** | Entity compilation into dynamic graph and relation meshes. | Python | API-based | Library | [Link](https://github.com/getzep/graphiti) |
+| **Letta (formerly MemGPT)** | Stateful agent runtime with persistent memory and continual learning; the current Letta Code source includes a terminal agent, App Server, channels, and a self-hosted runtime. | TypeScript | Hybrid | CLI / Web UI | [Link](https://github.com/letta-ai/letta-code) |
+| **Zep** | Managed context platform for agent memory and enterprise knowledge built around temporal Context Graphs. The self-hosted Community Edition is deprecated; Graphiti remains its open-source context-graph framework. | Python/TS/Go | API-based | Cloud / API | [Link](https://help.getzep.com/overview) |
+| **Graphiti** | Open-source framework for temporal knowledge graphs, with entity resolution and time-aware relationships for agent memory and context retrieval. | Python | Hybrid | Library | [Link](https://github.com/getzep/graphiti) |
 | **AgentMemory** | Indexable segmented vectors focused on code dependencies. | Python | Local Inference | CLI | [Link](https://github.com/rohitg00/agentmemory) |
 | **Tree Ring Memory** | Local-first memory lifecycle layer with scoped recall, forgetting, and consolidation. | Rust/SQLite | N/A | CLI | [Link](https://github.com/TerminallyLazy/Tree-Ring-Memory) |
 | **SoloPup Memory (public beta)** | DeepSeek Harness text-memory plugin with source references, project/global scope, conditions and correction history; lexical recall. | Node.js/JavaScript/SQLite | API-based | Library | [Link](https://github.com/OakcoderX/solopup-memory) |
@@ -356,7 +353,7 @@ Frameworks and pipelines designed to enforce policy constraints, prevent prompt 
 | **NeMo Guardrails** | Configurable execution constraint mechanisms enforcing topological programmable limits via semantic similarity vectors. | Python | Hybrid | Library | [Link](https://github.com/NVIDIA/NeMo-Guardrails) |
 | **Llama Guard** | Tuned safeguard classifier determining adversarial input topologies to reject unsafe conversational payloads. | Llama | API-based | Library | [Link](https://github.com/meta-llama/PurpleLlama) |
 | **Garak** | Systematic vulnerability scanner probing for hallucination vectors and jailbreak surfaces in LLM agents. | Python | API-based | CLI | [Link](https://github.com/leondz/garak) |
-| **Lakera Guard** | Comprehensive API-based security middleware blocking active execution attacks on agentic APIs. | Python | API-based | API | [Link](https://github.com/lakeraai) |
+| **Lakera Guard** | AI security and guardrail service for screening prompts, model outputs, and tool interactions for prompt injection, jailbreaks, and sensitive-data leakage. | API | API-based | API | [Link](https://docs.lakera.ai/guard) |
 | **Ironheights** | Static pre-install scanner for agent skill folders (SKILL.md and bundled files) that flags prompt injection, hidden text, credential reads, remote-exec installs and persistence, with integrity baselines and SARIF output. Rules run offline; optional LLM review via Ollama or an OpenAI-compatible API. | TypeScript/Node.js | Hybrid | CLI | [Link](https://github.com/Frank-Masciopinto/ironheights) |
 | **HOL Guard** | Local-first policy and approval controls for AI coding agents, evaluating shell, secrets and MCP changes before execution. | Python | N/A | CLI | [Link](https://hol.org/guard) |
 
@@ -369,7 +366,7 @@ Small language models (SLMs) and pruned tensors optimized natively for device-ed
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **MLC LLM** | Universal compiler deploying LLMs with aggressive static memory allocation to iOS, Android, and WebGPU architectures. | C++/Python | Local Inference | App/Web | [Link](https://github.com/mlc-ai/mlc-llm) |
 | **ExecuTorch** | PyTorch-native runtime supporting optimized quantized execution of specialized sub-agents on microcontroller environments. | C++/PyTorch | Local Inference | Embedded | [Link](https://github.com/pytorch/executorch) |
-| **TinyLlama** | Highly dense 1.1B parameter checkpoint aggressively optimized for near-instant inference routing on portable devices. | Weights | Local Inference | Library | [Link](https://github.com/jzhang38/TinyLlama) |
+
 
 ---
 
@@ -394,9 +391,8 @@ Frameworks and pipelines optimized for low-latency voice-to-voice communication,
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Pipecat** | Open-source framework for building voice and multimodal conversational agents featuring WebRTC bindings and streaming VAD. | Python/TS | API-based | Web/Node | [Link](https://github.com/pipecat-ai/pipecat) |
 | **LiveKit Agents** | High-performance infrastructure explicitly designed to host real-time programmable audio agents over globally distributed WebRTC meshes. | Go/Python | API-based | SDK | [Link](https://github.com/livekit/agents) |
-| **Vapi** | End-to-end voice AI platform abstraction allowing integration of interrupting, context-aware audio agents natively via SIP/WebRTC. | TypeScript | API-based | Web/App | [Link](https://github.com/VapiAI) |
-| **OmniChat** | Real-time voice agent framework supporting full-duplex audio with interruption handling and emotion detection. | Python | API-based | Docker | [Link](https://github.com/opengvlab/omnichat) |
-| **Retell AI** | Voice agent API with turn-taking logic, keyword detection, and custom voice cloning for agent personas. | TypeScript | API-based | API | [Link](https://github.com/RetellAI) |
+| **Vapi** | Developer platform for building and operating voice agents with configurable speech-to-text, language-model, and text-to-speech providers, telephony, and real-time call workflows. | TypeScript | API-based | API / Web UI | [Link](https://docs.vapi.ai/quickstart/introduction) |
+| **Retell AI** | Voice AI API for creating and operating agents that place and receive phone calls, with telephony, speech, model, event, and transcript interfaces. | TypeScript/Python | API-based | API | [Link](https://www.retellai.com/features/voice-ai-api) |
 
 ---
 
@@ -408,7 +404,6 @@ Automated systems that ingest chaotic data environments, generate complex SQL/Py
 | **Dataherald** | Natural Language-to-SQL engine constructed over relational databases, supporting RAG-style schema alignment and determinism. | Python | Hybrid | Web UI | [Link](https://github.com/Dataherald/dataherald) |
 | **PandasAI** | Conversational data analysis library that allows users to interact with their databases and dataframes using natural language. | Python | API-based | Jupyter | [Link](https://github.com/sinaptik-ai/pandas-ai) |
 | **LlamaIndex** | Though a data framework, its Agentic Data Engines autonomously route, synthesis, and query disparate vector and SQL nodes. | Python/TS | Hybrid | Library | [Link](https://github.com/run-llama/llama_index) |
-| **Datamatic** | Autonomous ETL agent that inspects data schemas, generates transformation code, and validates pipeline outputs. | Python | API-based | Web UI | [Link](https://github.com/datamatic-ai) |
 | **BlazeSQL** | Natural language to SQL agent supporting multiple database engines with query optimization and schema learning. | Python | API-based | Web UI | [Link](https://github.com/blazesql) |
 | **AI for Database** | Agentic AI that connects to any database (Postgres, MySQL, MongoDB) and enables natural language querying, self-refreshing dashboards, and workflow automation. | SaaS | Hybrid | Web UI | [Link](https://aifordatabase.com) |
 
