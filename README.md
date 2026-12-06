@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
-[![Stars](https://img.shields.io/github/stars/frangelbarrera/awesome-ai-agents?style=flat-square)](https://github.com/frangelbarrera/awesome-ai-agents)
+[![Stars](https://img.shields.io/github/stars/frangelbarrera/awesome-ai-agents?style=flat-square)](https://github.com/frangelbarrera/awesome-ai-agents/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/frangelbarrera/awesome-ai-agents?style=flat-square)](https://github.com/frangelbarrera/awesome-ai-agents/commits)
 [![Issues](https://img.shields.io/github/issues/frangelbarrera/awesome-ai-agents?style=flat-square)](https://github.com/frangelbarrera/awesome-ai-agents/issues)
 [![Contributors](https://img.shields.io/github/contributors/frangelbarrera/awesome-ai-agents?style=flat-square)](https://github.com/frangelbarrera/awesome-ai-agents/graphs/contributors)
@@ -92,7 +92,6 @@ Development, review, and scaling of source code managed by AI.
 | **GPT-Engineer** | Scaffolding compiler converting high-level markdown specs to fully initialized workspaces via sequential AST generation. | Python | API-based | CLI | [Link](https://github.com/gpt-engineer-org/gpt-engineer) |
 | **Agentlas OS** | Local-first agent OS for portable agent teams, cross-host orchestration, MCP/A2A, and verification gates. | Python | Hybrid | CLI | [Link](https://github.com/agentlas-ai/Agentlas-OS) |
 | **Cline** | IDE-embedded background worker interacting with the Language Server Protocol and filesystem watchdogs for code mutating. | TypeScript | Hybrid | IDE Extension | [Link](https://github.com/cline/cline) |
-
 | **molt** | Coding agent that won't say done on a false claim; verification on disk with receipts for accepts and refusals. Terminal and desktop. | TypeScript | Hybrid | CLI | [Link](https://github.com/solvyxtech/molt) |
 | **Plandex (inactive since Oct 2025)** | Open-source Go coding agent for large projects and real-world tasks; the repository's last push was October 3, 2025. | Go | Hybrid | CLI | [Link](https://github.com/plandex-ai/plandex) |
 | **Tabby** | Rust-optimized inference engine providing low-latency FIM (Fill-In-the-Middle) payload processing for code completion. | Rust/Docker | Local Inference | Docker | [Link](https://github.com/TabbyML/tabby) |
@@ -192,7 +191,6 @@ Interoperability protocols, tool-use specifications, and agent communication sta
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **MCP (Model Context Protocol)** | Open protocol for connecting AI applications to external tools and data through JSON-RPC; donated to the Agentic AI Foundation under the Linux Foundation. | TypeScript/Python | Hybrid | Library | [Link](https://github.com/modelcontextprotocol/modelcontextprotocol) |
 | **A2A (Agent-to-Agent)** | Open standard for communication between independent agents, including capability discovery, task delegation, streaming, and asynchronous updates; originally contributed by Google to the Linux Foundation and now part of the Agentic AI Foundation. | Python | Hybrid | Library | [Link](https://github.com/a2aproject/A2A) |
-
 | **OpenAI Realtime API** | Low-latency speech-to-speech API for real-time agents and tool use; browser clients can connect over WebRTC, server-side clients over WebSocket, and telephony integrations over SIP. | Python/TS | API-based | API | [Link](https://developers.openai.com/api/docs/guides/realtime) |
 
 
@@ -252,7 +250,6 @@ Agents integrated into enterprise pipelines, DevSecOps workflows, and corporate 
 | Project | Description | Stack | Engine | Deployment | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **GitLab Duo Agent Platform** | Agentic ecosystem integration in native CI/CD cycles. | Integration | API-based | Web UI | [Link](https://about.gitlab.com/gitlab-duo-agent-platform/) |
-
 | **Virtual Company Kernel** | Corporate structural role simulation with pure AI. | Python | Hybrid | CLI | [Link](https://gitlab.com/borrowbrain/virtual-company-kernel) |
 | **Ray Agentic Core** | Base layer for distributed routing, state management, and inference execution across multi-agent node clusters. | C++/Python | Hybrid | Docker | [Link](https://github.com/ray-project/ray) |
 
@@ -266,7 +263,6 @@ Portals to compare frameworks and hosted agents.
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **AI Agents Directory** | Categorized index of +1,300 utilities. | Web | N/A | Web UI | [Link](https://aiagentsdirectory.com/) |
 | **AI Agents List** | Feature and pricing evaluation of +600 software solutions. | Web | N/A | Web UI | [Link](https://aiagentslist.com/) |
-
 | **Glama MCP Directory** | Curated directory of MCP servers and AI agent tools with real-time availability checks. | Web | N/A | Web UI | [Link](https://glama.ai/mcp/servers) |
 | **Smithery** | Agent tool registry and marketplace enabling one-click installation of MCP-compatible agent extensions. | Web | N/A | Web UI | [Link](https://smithery.ai/) |
 
@@ -396,7 +392,6 @@ Frameworks and pipelines optimized for low-latency voice-to-voice communication,
 | **Pipecat** | Open-source framework for building voice and multimodal conversational agents featuring WebRTC bindings and streaming VAD. | Python/TS | API-based | Web/Node | [Link](https://github.com/pipecat-ai/pipecat) |
 | **LiveKit Agents** | High-performance infrastructure explicitly designed to host real-time programmable audio agents over globally distributed WebRTC meshes. | Go/Python | API-based | SDK | [Link](https://github.com/livekit/agents) |
 | **Vapi** | Developer platform for building and operating voice agents with configurable speech-to-text, language-model, and text-to-speech providers, telephony, and real-time call workflows. | TypeScript | API-based | API / Web UI | [Link](https://docs.vapi.ai/quickstart/introduction) |
-
 | **Retell AI** | Voice AI API for creating and operating agents that place and receive phone calls, with telephony, speech, model, event, and transcript interfaces. | TypeScript/Python | API-based | API | [Link](https://www.retellai.com/features/voice-ai-api) |
 
 ---
@@ -409,7 +404,6 @@ Automated systems that ingest chaotic data environments, generate complex SQL/Py
 | **Dataherald** | Natural Language-to-SQL engine constructed over relational databases, supporting RAG-style schema alignment and determinism. | Python | Hybrid | Web UI | [Link](https://github.com/Dataherald/dataherald) |
 | **PandasAI** | Conversational data analysis library that allows users to interact with their databases and dataframes using natural language. | Python | API-based | Jupyter | [Link](https://github.com/sinaptik-ai/pandas-ai) |
 | **LlamaIndex** | Though a data framework, its Agentic Data Engines autonomously route, synthesis, and query disparate vector and SQL nodes. | Python/TS | Hybrid | Library | [Link](https://github.com/run-llama/llama_index) |
-
 | **BlazeSQL** | Natural language to SQL agent supporting multiple database engines with query optimization and schema learning. | Python | API-based | Web UI | [Link](https://github.com/blazesql) |
 | **AI for Database** | Agentic AI that connects to any database (Postgres, MySQL, MongoDB) and enables natural language querying, self-refreshing dashboards, and workflow automation. | SaaS | Hybrid | Web UI | [Link](https://aifordatabase.com) |
 
