@@ -28,6 +28,9 @@ To ensure clarity across all repository tables, we classify tools using the foll
 - **Deployment Mode**: The primary interface for utilizing the tool (e.g., *CLI*, *Web UI*, *Docker*, *Library* / *SDK*).
 
 ---
+# *Other project by the maintainer*
+> - **[HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR):** Operator-controlled defensive MCP for IT, IoT and OT/ICS security assessment with NVD, CISA KEV and FIRST EPSS. **Alpha.**
+---
 
 ## 📑 Index
 1. [AI Agent Frameworks](#1-ai-agent-frameworks)
