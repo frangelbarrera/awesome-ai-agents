@@ -1,9 +1,5 @@
 # The AI Agents Repository
 
-<p align="center">
-  <img src="assets/images/1.png" alt="Awesome AI Agents Banner" width="100%">
-</p>
-
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
@@ -14,11 +10,7 @@
 [![Repo Size](https://img.shields.io/github/repo-size/frangelbarrera/awesome-ai-agents?style=flat-square)](https://github.com/frangelbarrera/awesome-ai-agents)
 
 A curated index of AI agent frameworks, security tools, and autonomous workflows for 2026. Covers offensive security, OSINT, coding assistants, and emerging protocols — with honest technical assessments.
-
-> [!TIP]
-> ➕ Know a tool that should be here? [Add it via PR](CONTRIBUTING.md) or [open an issue](https://github.com/frangelbarrera/awesome-ai-agents/issues).
 ---
-
 ## 📖 Glossary
 To ensure clarity across all repository tables, we classify tools using the following parameters:
 - **Engine Classification**:
