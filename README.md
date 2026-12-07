@@ -381,6 +381,7 @@ Autonomous financial agents interacting natively with blockchain nodes, executin
 | **Goat** | The Great Open Agent Toolkit. Middleware connecting off-chain AI reasoning with on-chain EVM transactional networks. | TypeScript | Hybrid | Web UI | [Link](https://github.com/goat-sdk/goat) |
 | **Spectral** | On-chain autonomous agent framework executing DeFi strategies with verifiable transaction logs. | Solidity/Python | Hybrid | Web UI | [Link](https://github.com/Spectral-Finance) |
 | **OLAS** | Open-source framework for deploying autonomous off-chain agents that interact with smart contracts and DAOs. | Python | Hybrid | Docker | [Link](https://github.com/valory-xyz/open-autonomy) |
+| **OursMeme MCP** | Remote Streamable HTTP MCP servers (48 general tools and 50 Binance Agentic Wallet tools) for BNB Chain perpetual futures market data and bounded-session execution without raw private key sharing (currently on BSC Testnet). | TypeScript / HTTP | N/A | API / Web UI | [Link](https://github.com/muranwirebaugh-cmyk/ours-mcp) |
 
 ---
 
