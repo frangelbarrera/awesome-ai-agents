@@ -359,6 +359,7 @@ Frameworks and pipelines designed to enforce policy constraints, prevent prompt 
 | **Ironheights** | Static pre-install scanner for agent skill folders (SKILL.md and bundled files) that flags prompt injection, hidden text, credential reads, remote-exec installs and persistence, with integrity baselines and SARIF output. Rules run offline; optional LLM review via Ollama or an OpenAI-compatible API. | TypeScript/Node.js | Hybrid | CLI | [Link](https://github.com/Frank-Masciopinto/ironheights) |
 | **HOL Guard** | Local-first policy and approval controls for AI coding agents, evaluating shell, secrets and MCP changes before execution. | Python | N/A | CLI | [Link](https://hol.org/guard) |
 | **Know Your Agent** | Educational signed-credential and scoped-authorization examples with narrowed delegation and revocation for synthetic agent purchases. | Python | N/A | Library | [Link](https://github.com/RishabhPande/know-your-agent) |
+| **Sovereign Verify MCP** | Pure Python 3 stdlib MCP server and CI verifier suite covering 14 regulatory and security gates (EU AI Act Annex IV, EU DORA RoI, EU NIS2, US SEC Cyber 8-K, EU CRA SBOM/OpenVEX, HIPAA Safe Harbor, DOJ Part 202) with deterministic Ed25519 receipts. | Python | N/A | CLI / Docker | [Link](https://github.com/pjrpjr/sovereign-verify-mcp) |
 
 ---
 
