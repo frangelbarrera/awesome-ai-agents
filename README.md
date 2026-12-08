@@ -293,6 +293,7 @@ Optimized semantic processing for professional and regulated fields.
 | **LogNorm** | Hosted MCP server that hands a site's SEO and AI-visibility backlog (audits, fixes, content drafts) to Claude Code, Codex and Cursor. | MCP (hosted) | API-based | CLI | [Link](https://lognorm.com) |
 | **NotFair** | Claude Code skill set for SEO, GEO, Google Ads, and Meta Ads. Connects to live account data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP to execute audits, keyword research, creative analysis, and bid management. | TypeScript | API-based | CLI | [Link](https://github.com/nowork-studio/NotFair) |
 | **Robot Speed** | Hosted SEO and AI-visibility MCP. OAuth remote exposes 39 tools; a rate-limited, read-only no-auth endpoint exposes 12 ([docs](https://www.robot-speed.com/mcp)). EU-hosted (Supabase + Vercel); read-only except 4 write tools. Submitted by the publisher. | Remote MCP (MIT) | API-based | Web UI | [Link](https://github.com/robot-speed/mcp) |
+| **Transformer.gg** | Hosted MCP server, REST API, and CLI for running creator sponsored-post campaigns on X, LinkedIn, Instagram, and TikTok from AI coding agents (discover creators, send offers, confirm live posts, and track results; [MCP docs](https://transformer.gg/docs#mcp)). | Remote MCP / REST / CLI | API-based | Web UI / CLI | [Link](https://transformer.gg/) |
 
 ---
 
