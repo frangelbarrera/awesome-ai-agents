@@ -271,6 +271,7 @@ Optimized semantic processing for professional and regulated fields.
 | **FinRobot** | Ingestion and quantitative analysis of corporate documents. | Python | API-based | Library | [Link](https://github.com/ai4finance-foundation/finrobot) |
 | **Dexter** | Iterative balance sheet research via reflection chains. | Python | API-based | CLI | [Link](https://github.com/virattt/dexter) |
 | **TradingAgents** | Distributed environment for transaction simulation. | Python | Hybrid | Docker | [Link](https://tradingagents-ai.github.io/) |
+| **IMBA Wallet Agent MCP** | Ed25519 REST API & MIT MCP servers for USDT-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20K gift cards & KYT. | TypeScript | API/MCP | Hosted / stdio | [Link](https://github.com/IMBAwallet/agent-mcp) |
 
 ### Medicine and Healthcare
 | Project | Description | Stack | Engine | Deployment | Link |
