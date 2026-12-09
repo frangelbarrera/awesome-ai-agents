@@ -259,6 +259,7 @@ Portals to compare frameworks and hosted agents.
 | **AI Agents List** | Feature and pricing evaluation of +600 software solutions. | Web | N/A | Web UI | [Link](https://aiagentslist.com/) |
 | **Glama MCP Directory** | Curated directory of MCP servers and AI agent tools with real-time availability checks. | Web | N/A | Web UI | [Link](https://glama.ai/mcp/servers) |
 | **Smithery** | Agent tool registry and marketplace enabling one-click installation of MCP-compatible agent extensions. | Web | N/A | Web UI | [Link](https://smithery.ai/) |
+| **Agents Finance** | Bilingual (EN/ES) index of documented AI agent setups and real cases in accounting and ERP (Xero, QuickBooks, NetSuite, Odoo, SAP), with step-by-step guides. | Web | N/A | Web UI | [Link](https://agentsfinance.io/ai-agents-for-accounting/) |
 
 ---
 
