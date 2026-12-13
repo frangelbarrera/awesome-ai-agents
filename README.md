@@ -351,6 +351,7 @@ Frameworks and pipelines designed to enforce policy constraints, prevent prompt 
 | **Ironheights** | Static pre-install scanner for agent skill folders (SKILL.md and bundled files) that flags prompt injection, hidden text, credential reads, remote-exec installs and persistence, with integrity baselines and SARIF output. Rules run offline; optional LLM review via Ollama or an OpenAI-compatible API. | TypeScript/Node.js | Hybrid | CLI | [Link](https://github.com/Frank-Masciopinto/ironheights) |
 | **HOL Guard** | Local-first policy and approval controls for AI coding agents, evaluating shell, secrets and MCP changes before execution. | Python | N/A | CLI | [Link](https://hol.org/guard) |
 | **Know Your Agent** | Educational signed-credential and scoped-authorization examples with narrowed delegation and revocation for synthetic agent purchases. | Python | N/A | Library | [Link](https://github.com/RishabhPande/know-your-agent) |
+| **Webin AgentRules Guard** | Offline zero-dependency security and token-bloat linter for AGENTS.md, CLAUDE.md, .cursorrules, and SKILL.md blocking Trojan Source BiDi controls, invisible Unicode tag smuggling, prompt injection, and hardcoded secrets with SARIF 2.1.0 CI output and an offline browser scanner. | TypeScript/Node.js | N/A | IDE Extension / CLI | [Link](https://github.com/webinstudio-plugins/webin-agent-rules-guard) |
 
 ---
 
