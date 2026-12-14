@@ -279,6 +279,7 @@ Optimized semantic processing for professional and regulated fields.
 | **OpenClaw Medical Skills** | Pre-trained operations on biomedical variables. | Python | Hybrid | Web UI | [Link](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) |
 | **HealthcareAgent** | Unification of logic layers and interfaces in clinical applications. | Python/Java | API-based | Library | [Link](https://github.com/AI-Hub-Admin/HealthcareAgent) |
 | **CareJobs.Now MCP** | Remote MCP server for US healthcare job search: open jobs, posted pay, employers and states. | TypeScript | N/A | Library | [Link](https://github.com/yumaheymans/carejobs-mcp) |
+| **Health Vietnam** | 5 clinical and nutrition agent skills, zero-auth Remote MCP server, and browser-private calculators across 15 languages. | Markdown/OpenAPI/MCP | N/A | Web UI | [Link](https://github.com/healthvietnam/healthvietnam.com) |
 
 ### Legal and Auditing
 | Project | Description | Stack | Engine | Deployment | Link |
