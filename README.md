@@ -102,6 +102,7 @@ Integration of agents with APIs, nodes, and conditional process flows.
 
 | Repository | Description | Stack | Engine | Deployment | Link |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **AnyAPP to Personal Agents** | MIT Agent Skill that turns an app's useful job into a reusable workflow, with 30 bilingual blueprints and an offline Python generator. | Python/Markdown | N/A | CLI | [Link](https://github.com/yuzhang-zhong/AnyAPP-to-PersonalAgents) |
 | **API.market MCP Gateway** | Proprietary hosted gateway with five tools for API discovery, execution, usage and subscriptions; OAuth or API keys; per-API free tiers and paid plans. | TypeScript/MCP | API-based | Web UI | [Gateway](https://api.market/api/mcp/gateway) |
 | **Aident Loadout** | Proprietary hosted MCP server (Streamable HTTP, OAuth sign-in) and CLI that let MCP clients search and run actions in connected third-party apps and use 400+ prebuilt Skills; stored API keys stay in Aident Vault and each action is logged in Audit; account required, pay-as-you-go. | TypeScript/MCP | API-based | CLI / Web UI | [Link](https://aident.ai) · [Docs](https://docs.aident.ai/loadout/mcp) |
 | **GitHub Agentic Workflows** | CI/CD pipeline wrapper converting natural language to GitHub Action YAML files triggering matrix runners. | YAML/TS | API-based | Docker | [Link](https://github.com/github/gh-aw) |
