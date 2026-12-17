@@ -159,6 +159,7 @@ Multimodal interactors for graphical interfaces via mouse and keyboard clicks.
 | **CUA** | Desktop container simulation environment. | Docker/Py | Local Inference | Docker | [Link](https://github.com/trycua/cua) |
 | **Bytebot** | Control of containers with natural language commands. | Python | Hybrid | Docker | [Link](https://github.com/bytebot-ai/bytebot) |
 | **Agent-Desktop** | Structured native adapter for GUI applications. | Rust | Local Inference | CLI | [Link](https://github.com/lahfir/agent-desktop) |
+| **computer-use-mini** | Background-first Chrome extension, OS accessibility, and PTY MCP server in a single Rust binary without stealing focus. | Rust | Hybrid | CLI / MCP | [Link](https://github.com/joenayer/computer-use-mini) |
 
 ---
 
