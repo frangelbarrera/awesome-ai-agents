@@ -159,6 +159,7 @@ Multimodal interactors for graphical interfaces via mouse and keyboard clicks.
 | **CUA** | Desktop container simulation environment. | Docker/Py | Local Inference | Docker | [Link](https://github.com/trycua/cua) |
 | **Bytebot** | Control of containers with natural language commands. | Python | Hybrid | Docker | [Link](https://github.com/bytebot-ai/bytebot) |
 | **Agent-Desktop** | Structured native adapter for GUI applications. | Rust | Local Inference | CLI | [Link](https://github.com/lahfir/agent-desktop) |
+| **Praxi-Bot** | Local-first desktop AI agent platform with permission controls; agents work with files, shell, browser and desktop apps, and actions that change something ask for approval first. | Rust/Tauri/TypeScript | Hybrid | App / CLI | [Link](https://github.com/emreocell/Praxi-Bot) |
 
 ---
 
