@@ -271,6 +271,7 @@ Optimized semantic processing for professional and regulated fields.
 | **FinRobot** | Ingestion and quantitative analysis of corporate documents. | Python | API-based | Library | [Link](https://github.com/ai4finance-foundation/finrobot) |
 | **Dexter** | Iterative balance sheet research via reflection chains. | Python | API-based | CLI | [Link](https://github.com/virattt/dexter) |
 | **TradingAgents** | Distributed environment for transaction simulation. | Python | Hybrid | Docker | [Link](https://tradingagents-ai.github.io/) |
+| **QuantDinger** | Research company filings with AI agents and test Python trading strategies against historical data. | Python / Vue | Hybrid | Docker | [Link](https://github.com/OpenByteInc/QuantDinger) |
 
 ### Medicine and Healthcare
 | Project | Description | Stack | Engine | Deployment | Link |
