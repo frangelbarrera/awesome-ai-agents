@@ -388,6 +388,7 @@ Frameworks and pipelines optimized for low-latency voice-to-voice communication,
 | **LiveKit Agents** | High-performance infrastructure explicitly designed to host real-time programmable audio agents over globally distributed WebRTC meshes. | Go/Python | API-based | SDK | [Link](https://github.com/livekit/agents) |
 | **Vapi** | Developer platform for building and operating voice agents with configurable speech-to-text, language-model, and text-to-speech providers, telephony, and real-time call workflows. | TypeScript | API-based | API / Web UI | [Link](https://docs.vapi.ai/quickstart/introduction) |
 | **Retell AI** | Voice AI API for creating and operating agents that place and receive phone calls, with telephony, speech, model, event, and transcript interfaces. | TypeScript/Python | API-based | API | [Link](https://www.retellai.com/features/voice-ai-api) |
+| **60db** | Voice API for agents with streaming text-to-speech, speech-to-text with speaker labels, voice cloning, and SIP telephony. The MIT-licensed MCP server exposes these as agent tools. Submitted by the publisher. | TypeScript | API-based | API / Remote MCP | [Link](https://github.com/60db-ai/mcp) |
 
 ---
 
