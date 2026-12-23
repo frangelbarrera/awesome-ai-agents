@@ -68,6 +68,7 @@ Base infrastructure to build autonomous agents.
 | **SmolAgents** | Minimal dependency wrapper supporting local safetensors parsing and direct execution of inline python tools. | Python | Hybrid | Library | [Link](https://github.com/huggingface/smolagents) |
 | **SuperAGI (historical; inactive since Jan 2025)** | Open-source Docker-based platform for building and running autonomous agents with tool integrations and monitoring; last repository push was January 22, 2025. | Docker/Python | Hybrid | Web UI | [Link](https://github.com/TransformerOptimus/SuperAGI) |
 | **SandBase Harness** | Self-hosted runtime for AI coding agents with isolated workspaces, policy-gated tool execution, MCP support, and auditable task receipts. | TypeScript/Docker | Hybrid | Docker | [Link](https://github.com/sandbaseai/sandbase-harness) |
+| **RocketRide** | Open source (MIT) AI meta-harness with a C++ runtime, Python and TypeScript SDKs, a CLI and a built-in MCP server for building, testing and running AI agents in production. | C++/Python/TS | Hybrid | Library | [Link](https://github.com/rocketride-org/rocketride-server) |
 
 ---
 
