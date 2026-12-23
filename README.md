@@ -196,6 +196,7 @@ Tracing, monitoring, and debugging agent executions in production.
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Langfuse** | Open-source LLM observability platform tracing agent runs, prompt versions, and cost metrics with self-hosted option. | TypeScript/Python | API-based | Web UI | [Link](https://github.com/langfuse/langfuse) |
 | **LangSmith** | LangChain's native tracing and evaluation platform for debugging multi-step agent pipelines and regression testing. | Python/TS | API-based | Web UI | [Link](https://github.com/langchain-ai/langsmith-sdk) |
+| **NeoMundi for OpenAI Agents SDK** | Records per-call latency and provider token counts on the Responses API, separating model calls before and after a tool runs. | Python | API-based | Library | [Link](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/openai-agents) |
 | **Arize Phoenix** | Open-source AI observability engine for tracing LLM calls, evaluating RAG quality, and detecting hallucinations. | Python | Local Inference | Jupyter | [Link](https://github.com/Arize-ai/phoenix) |
 | **Helicone** | Open-source proxy layer logging LLM requests with caching, rate limiting, and cost analytics dashboards. | TypeScript | API-based | Web UI | [Link](https://github.com/Helicone/helicone) |
 | **Braintrust** | Evaluation framework for scoring agent outputs against golden datasets with automatic regression detection. | TypeScript | API-based | Web UI | [Link](https://github.com/braintrustdata/braintrust-sdk) |
