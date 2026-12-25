@@ -203,6 +203,7 @@ Tracing, monitoring, and debugging agent executions in production.
 | **OrcaReplay** | Local record-and-replay proxy for agent runs: captures provider traffic (prompts, tool calls, responses) into a trace and replays the run from it without calling the provider again, for deterministic debugging and regression diffs. | TypeScript/Node | Hybrid | CLI | [Link](https://github.com/Continuum-AI-Corp/OrcaReplay) |
 | **Self-Auditing Agent** | Public audit log for an agent's own claims: each recorded conclusion links a runnable command a third party can execute, so the process is reviewable rather than just its output. Ships gatecheck, a mutation tester that runs 175 mutations against the project's own validator and reports the ones it fails to catch. | Python | N/A | CLI | [Link](https://github.com/simin-yuan/self-auditing-agent) |
 | **EvalShift** | Replays recorded agent runs (model calls, tool calls, final output) on the current and a candidate model and reports per-case tool-call and output regressions with paired statistics; a GitHub Action gates model changes in CI. | Python | Hybrid | CLI | [Link](https://github.com/evalshift/evalshift-cli) |
+| **AgentClash** | Runs the same task across models and agent harnesses in sandboxes, scores runs with deterministic validators and rubric-based LLM judges, and compares a candidate run with a baseline to gate releases in CI. | Go/TypeScript | API-based | CLI / Web UI | [Link](https://github.com/agentclash/agentclash) |
 
 ---
 
