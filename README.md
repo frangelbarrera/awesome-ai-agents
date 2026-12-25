@@ -271,6 +271,7 @@ Optimized semantic processing for professional and regulated fields.
 | **FinRobot** | Ingestion and quantitative analysis of corporate documents. | Python | API-based | Library | [Link](https://github.com/ai4finance-foundation/finrobot) |
 | **Dexter** | Iterative balance sheet research via reflection chains. | Python | API-based | CLI | [Link](https://github.com/virattt/dexter) |
 | **TradingAgents** | Distributed environment for transaction simulation. | Python | Hybrid | Docker | [Link](https://tradingagents-ai.github.io/) |
+| **nyxsynth-mcp** | Open-source Python MCP server for HTTP 402 autonomous agent settlement with post-quantum signatures, hard spend caps, 3-state crash reconciliation, and instant kill switch. | Python | N/A | CLI | [Link](https://github.com/NyxSynth/nyxsynth-mcp) |
 
 ### Medicine and Healthcare
 | Project | Description | Stack | Engine | Deployment | Link |
