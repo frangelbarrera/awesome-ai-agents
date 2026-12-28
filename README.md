@@ -271,6 +271,7 @@ Optimized semantic processing for professional and regulated fields.
 | **FinRobot** | Ingestion and quantitative analysis of corporate documents. | Python | API-based | Library | [Link](https://github.com/ai4finance-foundation/finrobot) |
 | **Dexter** | Iterative balance sheet research via reflection chains. | Python | API-based | CLI | [Link](https://github.com/virattt/dexter) |
 | **TradingAgents** | Distributed environment for transaction simulation. | Python | Hybrid | Docker | [Link](https://tradingagents-ai.github.io/) |
+| **Unhidea Research MCP** | Strictly read-only remote MCP v2.0 server (11 tools, 8 prompts) for institutional equity research commentary, multi-bank briefings, Congress trades, and market risk desks. | MCP (hosted) | API-based | Web UI / CLI | [Link](https://unhidea.com/en/mcp) |
 
 ### Medicine and Healthcare
 | Project | Description | Stack | Engine | Deployment | Link |
