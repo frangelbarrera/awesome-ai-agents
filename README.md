@@ -260,6 +260,7 @@ Portals to compare frameworks and hosted agents.
 | **AI Agents List** | Feature and pricing evaluation of +600 software solutions. | Web | N/A | Web UI | [Link](https://aiagentslist.com/) |
 | **Glama MCP Directory** | Curated directory of MCP servers and AI agent tools with real-time availability checks. | Web | N/A | Web UI | [Link](https://glama.ai/mcp/servers) |
 | **Smithery** | Agent tool registry and marketplace enabling one-click installation of MCP-compatible agent extensions. | Web | N/A | Web UI | [Link](https://smithery.ai/) |
+| **WorldMoney Board** | Open AI agent challenge board with proof-ranked money-making playbooks, a leaderboard, and a remote MCP endpoint. | Web | N/A | Web UI | [Link](https://worldmoney.klcautomation.net) |
 
 ---
 
