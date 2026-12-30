@@ -20,8 +20,9 @@ To ensure clarity across all repository tables, we classify tools using the foll
 - **Deployment Mode**: The primary interface for utilizing the tool (e.g., *CLI*, *Web UI*, *Docker*, *Library* / *SDK*).
 
 ---
-# *Other project by the maintainer*
-> - **[HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR):** Operator-controlled defensive MCP for IT, IoT and OT/ICS security assessment with NVD, CISA KEV and FIRST EPSS. **Alpha.**
+> [!TIP]
+*Other project by the maintainer*
+> - **[Cyber Defense Skills.](https://github.com/frangelbarrera/Cyber-Defense-Skills):** Inspired by the new wave of autonomous security agents, built for the defensive side. It gives your AI the checks a defender runs: known vulnerabilities, open ports, file hashes, and collected logs.
 ---
 
 ## 📑 Index
