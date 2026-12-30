@@ -69,6 +69,7 @@ Base infrastructure to build autonomous agents.
 | **SmolAgents** | Minimal dependency wrapper supporting local safetensors parsing and direct execution of inline python tools. | Python | Hybrid | Library | [Link](https://github.com/huggingface/smolagents) |
 | **SuperAGI (historical; inactive since Jan 2025)** | Open-source Docker-based platform for building and running autonomous agents with tool integrations and monitoring; last repository push was January 22, 2025. | Docker/Python | Hybrid | Web UI | [Link](https://github.com/TransformerOptimus/SuperAGI) |
 | **SandBase Harness** | Self-hosted runtime for AI coding agents with isolated workspaces, policy-gated tool execution, MCP support, and auditable task receipts. | TypeScript/Docker | Hybrid | Docker | [Link](https://github.com/sandbaseai/sandbase-harness) |
+| **ZAL (ZeroLog Agent Language)** | Early-stage typed agent language & VM (BSL 1.1 source-available; Apache 2.0 after 4 years) with compile-time capabilities, `Secret<T>` leak prevention, nested budgets, Cranelift JIT/AOT, and JSONL `JournalStore`. | Rust | Hybrid | CLI | [Link](https://github.com/ZerologCH/zal) |
 
 ---
 
