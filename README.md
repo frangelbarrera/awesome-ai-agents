@@ -323,6 +323,7 @@ Parameterized sets of cases for deterministic measurement.
 | **ClawBench** | Live-site browser-agent benchmark with 283 V1/V2 tasks and five-layer execution traces. | Python/Docker | N/A | CLI | [Link](https://github.com/TIGER-AI-Lab/ClawBench) |
 | **WebsiteBench** | Benchmark for agents that reconstruct full-stack websites through browser exploration, evaluated on appearance and behavior. | Python/Harbor/Docker | N/A | CLI | [Link](https://github.com/TIGER-AI-Lab/WebsiteBench) |
 | **YYLO Benchmark** | Every candidate receives a dedicated fresh repository; evaluator profiles support deterministic commands and configurable LLM judges, and retained receipts, manifests, terminals, and evaluator provenance form one hash-verified evidence chain. | TypeScript/Node | N/A | CLI | [Link](https://github.com/yylo-dev/yylo-benchmark) |
+| **AI Workflow Benchmark** | Compares coding workflows on fixed repository revisions and records task outcomes and traces. | Python | N/A | CLI | [Link](https://github.com/xmpuspus/ai-workflow-benchmark) |
 
 ---
 
