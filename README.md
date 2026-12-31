@@ -377,6 +377,7 @@ Autonomous financial agents interacting natively with blockchain nodes, executin
 | **Goat** | The Great Open Agent Toolkit. Middleware connecting off-chain AI reasoning with on-chain EVM transactional networks. | TypeScript | Hybrid | Web UI | [Link](https://github.com/goat-sdk/goat) |
 | **Spectral** | On-chain autonomous agent framework executing DeFi strategies with verifiable transaction logs. | Solidity/Python | Hybrid | Web UI | [Link](https://github.com/Spectral-Finance) |
 | **OLAS** | Open-source framework for deploying autonomous off-chain agents that interact with smart contracts and DAOs. | Python | Hybrid | Docker | [Link](https://github.com/valory-xyz/open-autonomy) |
+| **TxGuard** | MCP server and HTTP API that simulates AI agents' unsigned EVM and Solana transactions and returns ALLOW, WARN or BLOCK decisions based on token risks and wallet policies. | JavaScript / Cloudflare Workers | N/A | MCP / HTTP API / CLI | [Link](https://github.com/idioma/txguard) |
 
 ---
 
