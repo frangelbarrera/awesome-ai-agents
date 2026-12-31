@@ -95,6 +95,7 @@ Development, review, and scaling of source code managed by AI.
 | **Sillage** | Self-hosted mobile-first web UI that drives the native Claude Code and Codex CLIs on your own machine, with server-side session journals that outlive the client, full-text search across conversations, an IDE panel (files, editor, diffs, terminal), and a board the agents read through its own MCP server. Installable PWA with push. | TypeScript | Hybrid | Web UI / Docker | [Link](https://github.com/MarlBurroW/sillage) |
 | **Zaru** | Terminal agent that runs model-requested tool calls behind per-call permission prompts, re-runs project-declared validator commands until they pass, and logs every step to a JSONL transcript. Pre-alpha, Linux only. | Rust | Hybrid | CLI | [Link](https://github.com/100monkeys-ai/zaru-cli) |
 | **Open Max** | A high-performance, self-extensible terminal coding agent harness in Rust, optimized for prompt caching. The agent can write new tools and skills as files and call them on its next step. MIT. | Rust | Hybrid | CLI | [Link](https://github.com/Max17190/open-max) |
+| **claude-kk** | Desktop setup client that configures a local Claude Code environment in one click; users sign in with their own Anthropic account and connect directly, with no accounts or API endpoints provided. | Desktop app | API-based | CLI | [Link](https://github.com/kk43994/claude-kk) |
 
 ---
 
