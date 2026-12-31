@@ -309,6 +309,7 @@ Semantic hypervectorial storage persisting across context limitations.
 | **AgentMemory** | Indexable segmented vectors focused on code dependencies. | Python | Local Inference | CLI | [Link](https://github.com/rohitg00/agentmemory) |
 | **Tree Ring Memory** | Local-first memory lifecycle layer with scoped recall, forgetting, and consolidation. | Rust/SQLite | N/A | CLI | [Link](https://github.com/TerminallyLazy/Tree-Ring-Memory) |
 | **SoloPup Memory (public beta)** | DeepSeek Harness text-memory plugin with source references, project/global scope, conditions and correction history; lexical recall. | Node.js/JavaScript/SQLite | API-based | Library | [Link](https://github.com/OakcoderX/solopup-memory) |
+| **remio Harness Plugin** | MCP bridge that retrieves notes and files from a running remio desktop knowledge base. | TypeScript / Node.js | N/A | CLI | [Link](https://github.com/ShakeLv/remio-harness-plugin) |
 
 ---
 
