@@ -375,6 +375,7 @@ Autonomous financial agents interacting natively with blockchain nodes, executin
 | **Eliza** | Specialized multi-agent framework tailored for interacting with crypto endpoints, executing DeFi operations, and orchestrating decentralized DAOs. | TypeScript | Hybrid | Node | [Link](https://github.com/elizaOS/eliza) |
 | **Rig** | Rust-native ecosystem building secure Web3 agents capable of deterministic contract execution and complex state transitions. | Rust | Hybrid | Node | [Link](https://github.com/0xPlaygrounds/rig) |
 | **Goat** | The Great Open Agent Toolkit. Middleware connecting off-chain AI reasoning with on-chain EVM transactional networks. | TypeScript | Hybrid | Web UI | [Link](https://github.com/goat-sdk/goat) |
+| **DexPaprika MCP** | MCP server giving agents read access to DEX pools, tokens, OHLCV candles and swaps on 30+ chains. Free tier needs no API key; some tools need a paid plan. | TypeScript | API-based | CLI | [Link](https://github.com/coinpaprika/dexpaprika-mcp) |
 | **Spectral** | On-chain autonomous agent framework executing DeFi strategies with verifiable transaction logs. | Solidity/Python | Hybrid | Web UI | [Link](https://github.com/Spectral-Finance) |
 | **OLAS** | Open-source framework for deploying autonomous off-chain agents that interact with smart contracts and DAOs. | Python | Hybrid | Docker | [Link](https://github.com/valory-xyz/open-autonomy) |
 
