@@ -272,6 +272,7 @@ Optimized semantic processing for professional and regulated fields.
 | **FinRobot** | Ingestion and quantitative analysis of corporate documents. | Python | API-based | Library | [Link](https://github.com/ai4finance-foundation/finrobot) |
 | **Dexter** | Iterative balance sheet research via reflection chains. | Python | API-based | CLI | [Link](https://github.com/virattt/dexter) |
 | **TradingAgents** | Distributed environment for transaction simulation. | Python | Hybrid | Docker | [Link](https://tradingagents-ai.github.io/) |
+| **AI K-Stock Data MCP** | Remote read-only MCP server and public JSON feed for South Korean equities (KOSPI/KOSDAQ/KONEX): T+1 settled closes, DART filing receipt times, and earnings (no API key; no ETFs; non-commercial). | JavaScript | N/A | Web UI | [Link](https://github.com/na77tech-creator/aikstockdata) |
 
 ### Medicine and Healthcare
 | Project | Description | Stack | Engine | Deployment | Link |
