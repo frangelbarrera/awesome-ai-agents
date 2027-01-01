@@ -236,6 +236,7 @@ Context architecture, design manuals, and additional directories.
 | **Awesome Agents (Kyrolabs)** | Extensive compilation of autonomy tools. | Markdown | N/A | Document | [Link](https://github.com/kyrolabs/awesome-agents) |
 | **Awesome AI Agents 2026** | List of emerging repositories and trends. | Markdown | N/A | Document | [Link](https://github.com/caramaschiHG/awesome-ai-agents-2026) |
 | **Awesome AI Agents (ianwieds)** | Categorized list of agent frameworks, coding and browser agents, voice, sandboxes and research. | Markdown | N/A | Document | [Link](https://github.com/ianwieds/awesome-ai-agents) |
+| **AI Agent Frameworks Compared** | Comparison of ten agent frameworks on licence, languages, human approval, tracing, MCP, and A2A support. | Web | N/A | Document | [Link](https://aiagentsearch.ai/ai-agent-frameworks-compared.html) |
 
 ---
 
