@@ -271,6 +271,7 @@ Optimized semantic processing for professional and regulated fields.
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **FinRobot** | Ingestion and quantitative analysis of corporate documents. | Python | API-based | Library | [Link](https://github.com/ai4finance-foundation/finrobot) |
 | **Dexter** | Iterative balance sheet research via reflection chains. | Python | API-based | CLI | [Link](https://github.com/virattt/dexter) |
+| **Mooncatcher Wire** | Live crypto news wire ranked by market impact, with a daily blog, Signals, and a free read-only remote MCP server (15 tools, no API key) at https://www.mooncatcherwire.com/mcp. | MCP (hosted) | API-based | Web UI | [Link](https://www.mooncatcherwire.com) |
 | **TradingAgents** | Distributed environment for transaction simulation. | Python | Hybrid | Docker | [Link](https://tradingagents-ai.github.io/) |
 
 ### Medicine and Healthcare
